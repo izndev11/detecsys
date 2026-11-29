@@ -1,0 +1,7 @@
+grade;status;frame_inicio;frame_fim;frames_nitidos;frames_borrados;posicoes_amostradas;posicoes_avaliadas;posicoes_presentes;posicoes_ausentes;observacao;defeitos
+1;DESCARTADA;521;521;1;0;24;0;0;0;poucos frames visíveis: 1/5;
+2;DESCARTADA;561;562;2;0;48;0;0;0;poucos frames visíveis: 2/5;
+3;DESCARTADA;638;639;2;0;48;0;0;0;poucos frames visíveis: 2/5;
+4;DESCARTADA;1045;1045;1;0;24;0;0;0;poucos frames visíveis: 1/5;
+5;DESCARTADA;1256;1256;1;0;24;0;0;0;poucos frames visíveis: 1/5;
+6;DESCARTADA;2044;2044;1;0;24;0;0;0;poucos frames visíveis: 1/5;

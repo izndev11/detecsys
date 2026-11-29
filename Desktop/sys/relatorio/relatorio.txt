@@ -1,0 +1,34 @@
+ANÁLISE GERAL
+Frames lidos do vídeo: 2710
+Sessões de grade detectadas: 6
+Grades inspecionadas: 0 | OK: 0 | Reprovadas: 0
+Não inspecionadas: 0 | Descartadas como ruído: 6
+Frames com grade detectada: 8 | Nítidos: 8 | Borrados: 0
+Posições amostradas: 192
+Posições com classificação final: 0 | Garrafas presentes: 0 | Ausentes: 0
+
+DETALHE POR GRADE
+Grade 1: DESCARTADA (1 frames nítidos, 0 borrados)
+   - Posições amostradas: 24
+   - Posições com classificação final: 0 | Presentes: 0 | Ausentes: 0
+   - poucos frames visíveis: 1/5
+Grade 2: DESCARTADA (2 frames nítidos, 0 borrados)
+   - Posições amostradas: 48
+   - Posições com classificação final: 0 | Presentes: 0 | Ausentes: 0
+   - poucos frames visíveis: 2/5
+Grade 3: DESCARTADA (2 frames nítidos, 0 borrados)
+   - Posições amostradas: 48
+   - Posições com classificação final: 0 | Presentes: 0 | Ausentes: 0
+   - poucos frames visíveis: 2/5
+Grade 4: DESCARTADA (1 frames nítidos, 0 borrados)
+   - Posições amostradas: 24
+   - Posições com classificação final: 0 | Presentes: 0 | Ausentes: 0
+   - poucos frames visíveis: 1/5
+Grade 5: DESCARTADA (1 frames nítidos, 0 borrados)
+   - Posições amostradas: 24
+   - Posições com classificação final: 0 | Presentes: 0 | Ausentes: 0
+   - poucos frames visíveis: 1/5
+Grade 6: DESCARTADA (1 frames nítidos, 0 borrados)
+   - Posições amostradas: 24
+   - Posições com classificação final: 0 | Presentes: 0 | Ausentes: 0
+   - poucos frames visíveis: 1/5
